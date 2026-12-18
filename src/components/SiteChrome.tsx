@@ -16,7 +16,7 @@ const PAGES = [
   { t: "Home", url: `${SITE}/`, icon: icon16('<path d="M2.5 7.5 8 3l5.5 4.5V13h-11z"/><path d="M6.5 13V9.5h3V13"/>'), text: "bio about joy cai" },
   { t: "Experience", url: `${SITE}/experience`, icon: icon16('<rect x="2" y="5" width="12" height="8"/><path d="M6 5V3h4v2M2 9h12"/>'), text: "experience log resume roles work history education" },
   { t: "Tools", url: `${SITE}/tools`, icon: icon16('<path d="M5.5 2.5 2.5 5.5l3 3M10.5 7.5l3 3-3 3M9.5 2.5l-3 11"/>'), text: "tools projects built founders investors" },
-  { t: "Blog", url: `${SITE}/blog`, icon: icon16('<path d="M11 2.5l2.5 2.5L6 12.5H3.5V10z"/><path d="M9.5 4l2.5 2.5"/>'), text: "blog writing posts deep dives pitch notes" },
+  { t: "Deep Dives", url: `${SITE}/deepdives`, icon: icon16('<path d="M11 2.5l2.5 2.5L6 12.5H3.5V10z"/><path d="M9.5 4l2.5 2.5"/>'), text: "blog writing posts deep dives pitch notes" },
   { t: "Adopt Don't Shop", url: `${SITE}/adoptdontshop`, icon: PUPPY, text: "adopt dont shop pets dogs cats rabbits shelters rescues animals luke" },
   { t: "Contact", url: `${SITE}/contact`, icon: icon16('<rect x="2" y="3.5" width="12" height="9"/><path d="M2 4l6 5 6-5"/>'), text: "contact email message form consulting" },
 ];
